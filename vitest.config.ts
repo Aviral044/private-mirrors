@@ -30,7 +30,7 @@ export default defineConfig({
     typecheck: {
       enabled: true,
       checker: 'tsc',
-      include: ['test/**/*.ts'],
+      include: ['test/**/*.{test,spec}.?(c|m)[jt]s?(x)'],
       tsconfig: './tsconfig.json',
     },
   },
