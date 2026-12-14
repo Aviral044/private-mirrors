@@ -2,6 +2,7 @@ import { z } from 'zod'
 
 // this type is generated from the graphql query to support
 // the requirements of the primer datatable component
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
 const ForksObject = z.object({
   organization: z.object({
     repositories: z.object({
